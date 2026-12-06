@@ -23,8 +23,7 @@ export const navLinks = [
 
 export const about = [
   "I'm a Java Full Stack Developer who enjoys turning real business workflows into clean, dependable software. I work across Spring Boot services, Angular front-ends and relational databases, and I care about validations, security and performance as much as features.",
-  "Recently I've been building AI-enabled products — a WhatsApp chatbot for a battery manufacturing enterprise and an AI-driven placement platform with mock-interview feedback — and testing them with JMeter and OWASP ZAP before they ship.",
-];
+]
 
 export const stats = [
   { value: 1.6, decimals: 1, suffix: '', label: 'Years of experience' },
